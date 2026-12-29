@@ -5,8 +5,8 @@
     "enabled": true,
     "priority": 1,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.933Z",
-    "subscribers": 5790000
+    "last_synced_at": "2026-12-29T03:26:50.114Z",
+    "subscribers": 5780000
   },
   {
     "channel_id": "UCKA_6r3CWC76x_EaFO6jsPA",
@@ -23,7 +23,7 @@
     "enabled": true,
     "priority": 1,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.925Z",
+    "last_synced_at": "2026-12-29T03:26:50.089Z",
     "subscribers": 3510000
   },
   {
@@ -32,7 +32,7 @@
     "enabled": true,
     "priority": 1,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.945Z",
+    "last_synced_at": "2026-12-29T03:26:50.089Z",
     "subscribers": 2300000
   },
   {
@@ -41,7 +41,7 @@
     "enabled": true,
     "priority": 1,
     "category_hint": "dessert",
-    "last_synced_at": "2026-12-28T00:31:48.943Z",
+    "last_synced_at": "2026-12-29T03:26:50.098Z",
     "subscribers": 2010000
   },
   {
@@ -68,7 +68,7 @@
     "enabled": true,
     "priority": 1,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.967Z",
+    "last_synced_at": "2026-12-29T03:26:50.078Z",
     "subscribers": 1680000
   },
   {
@@ -86,7 +86,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.954Z",
+    "last_synced_at": "2026-12-29T03:26:50.173Z",
     "subscribers": 519000
   },
   {
@@ -95,7 +95,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.970Z",
+    "last_synced_at": "2026-12-29T03:26:50.089Z",
     "subscribers": 2540000
   },
   {
@@ -104,7 +104,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.898Z",
+    "last_synced_at": "2026-12-29T03:26:50.090Z",
     "subscribers": 2880000
   },
   {
@@ -198,7 +198,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.021Z",
+    "last_synced_at": "2026-12-29T03:26:50.115Z",
     "subscribers": 989000
   },
   {
@@ -237,7 +237,7 @@
     "priority": 2,
     "category_hint": "dessert",
     "last_synced_at": "2026-12-28T00:31:48.958Z",
-    "subscribers": 1490
+    "subscribers": 1480
   },
   {
     "channel_id": "UCM8I0fLEuue4wvyk19EVBwA",
@@ -292,8 +292,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "microwave",
-    "last_synced_at": "2026-12-28T00:31:48.958Z",
-    "subscribers": 29700
+    "last_synced_at": "2026-12-29T03:26:50.125Z",
+    "subscribers": 29900
   },
   {
     "channel_id": "UCFiYPUhUzLKoi-cZ0AwpjLA",
@@ -310,7 +310,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.915Z",
+    "last_synced_at": "2026-12-29T03:26:50.134Z",
     "subscribers": 5490000
   },
   {
@@ -329,8 +329,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.976Z",
-    "subscribers": 699000
+    "last_synced_at": "2026-12-29T03:26:50.080Z",
+    "subscribers": 700000
   },
   {
     "channel_id": "UCStb6xqP228XXUykrrY-_CQ",
@@ -338,7 +338,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.929Z",
+    "last_synced_at": "2026-12-29T03:26:50.150Z",
     "subscribers": 1250000
   },
   {
@@ -358,7 +358,7 @@
     "priority": 3,
     "category_hint": "snack",
     "last_synced_at": "2026-12-28T00:31:49.004Z",
-    "subscribers": 62600
+    "subscribers": 62700
   },
   {
     "channel_id": "UCh7eZRa60GaY719mThEuakQ",
@@ -386,8 +386,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.029Z",
-    "subscribers": 587000
+    "last_synced_at": "2026-12-29T03:26:50.139Z",
+    "subscribers": 588000
   },
   {
     "channel_id": "UCheorT3e78dgvFXsgP3p3sw",
@@ -423,7 +423,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.917Z",
+    "last_synced_at": "2026-12-29T03:26:50.115Z",
     "subscribers": 1170000
   },
   {
@@ -442,7 +442,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.976Z",
+    "last_synced_at": "2026-12-29T03:26:50.106Z",
     "subscribers": 1030000
   },
   {
@@ -451,7 +451,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.941Z",
+    "last_synced_at": "2026-12-29T03:26:50.090Z",
     "subscribers": 301000
   },
   {
@@ -526,7 +526,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.940Z",
+    "last_synced_at": "2026-12-29T03:26:50.105Z",
     "subscribers": 272000
   },
   {
@@ -544,7 +544,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "microwave",
-    "last_synced_at": "2026-12-28T00:31:48.916Z",
+    "last_synced_at": "2026-12-29T03:26:50.133Z",
     "subscribers": 28500
   },
   {
@@ -553,8 +553,8 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "air_fryer",
-    "last_synced_at": "2026-12-28T00:31:48.990Z",
-    "subscribers": 3320
+    "last_synced_at": "2026-12-29T03:26:50.139Z",
+    "subscribers": 3400
   },
   {
     "channel_id": "UCHZiw853359R4LhXEOCP13A",
@@ -599,7 +599,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.894Z",
+    "last_synced_at": "2026-12-29T03:26:50.099Z",
     "subscribers": 89000
   },
   {
@@ -608,7 +608,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.950Z",
+    "last_synced_at": "2026-12-29T03:26:50.106Z",
     "subscribers": 1650000
   },
   {
@@ -636,7 +636,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.955Z",
+    "last_synced_at": "2026-12-29T03:26:50.126Z",
     "subscribers": 973000
   },
   {
@@ -645,7 +645,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.064Z",
+    "last_synced_at": "2026-12-29T03:26:50.140Z",
     "subscribers": 700000
   },
   {
@@ -663,7 +663,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.994Z",
+    "last_synced_at": "2026-12-29T03:26:50.106Z",
     "subscribers": 519000
   },
   {
@@ -690,7 +690,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.991Z",
+    "last_synced_at": "2026-12-29T03:26:50.100Z",
     "subscribers": 353000
   },
   {
@@ -699,7 +699,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.957Z",
+    "last_synced_at": "2026-12-29T03:26:50.145Z",
     "subscribers": 273000
   },
   {
@@ -726,7 +726,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.980Z",
+    "last_synced_at": "2026-12-29T03:26:50.100Z",
     "subscribers": 143000
   },
   {
@@ -735,7 +735,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.943Z",
+    "last_synced_at": "2026-12-29T03:26:50.116Z",
     "subscribers": 130000
   },
   {
@@ -744,7 +744,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.979Z",
+    "last_synced_at": "2026-12-29T03:26:50.107Z",
     "subscribers": 106000
   },
   {
@@ -753,7 +753,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.899Z",
+    "last_synced_at": "2026-12-29T03:26:50.107Z",
     "subscribers": 141000
   },
   {
@@ -762,7 +762,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.911Z",
+    "last_synced_at": "2026-12-29T03:26:50.126Z",
     "subscribers": 92200
   },
   {
@@ -791,7 +791,7 @@
     "priority": 3,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:48.889Z",
-    "subscribers": 75400
+    "subscribers": 75500
   },
   {
     "channel_id": "UCOGiZribvw4yWsIay6UPRUg",
@@ -808,7 +808,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.973Z",
+    "last_synced_at": "2026-12-29T03:26:50.127Z",
     "subscribers": 65400
   },
   {
@@ -826,7 +826,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.979Z",
+    "last_synced_at": "2026-12-29T03:26:50.171Z",
     "subscribers": 53900
   },
   {
@@ -835,7 +835,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.926Z",
+    "last_synced_at": "2026-12-29T03:26:50.145Z",
     "subscribers": 51500
   },
   {
@@ -853,7 +853,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.894Z",
+    "last_synced_at": "2026-12-29T03:26:50.099Z",
     "subscribers": 39000
   },
   {
@@ -871,7 +871,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.989Z",
+    "last_synced_at": "2026-12-29T03:26:50.150Z",
     "subscribers": 37300
   },
   {
@@ -880,7 +880,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.930Z",
+    "last_synced_at": "2026-12-29T03:26:50.150Z",
     "subscribers": 32400
   },
   {
@@ -889,7 +889,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.912Z",
+    "last_synced_at": "2026-12-29T03:26:50.127Z",
     "subscribers": 30600
   },
   {
@@ -908,7 +908,7 @@
     "priority": 3,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:48.962Z",
-    "subscribers": 29700
+    "subscribers": 29800
   },
   {
     "channel_id": "UCn1JA6jFDgR8x19bRdA1UUA",
@@ -916,7 +916,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.895Z",
+    "last_synced_at": "2026-12-29T03:26:50.647Z",
     "subscribers": 28300
   },
   {
@@ -935,7 +935,7 @@
     "priority": 3,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:49.019Z",
-    "subscribers": 20300
+    "subscribers": 20400
   },
   {
     "channel_id": "UCa53m6ll-NFynJBK-VUXg_w",
@@ -979,7 +979,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.896Z",
+    "last_synced_at": "2026-12-29T03:26:50.101Z",
     "subscribers": 14200
   },
   {
@@ -1006,7 +1006,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.988Z",
+    "last_synced_at": "2026-12-29T03:26:50.101Z",
     "subscribers": 1240000
   },
   {
@@ -1079,7 +1079,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.889Z",
+    "last_synced_at": "2026-12-29T03:26:50.092Z",
     "subscribers": 122000
   },
   {
@@ -1097,7 +1097,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.912Z",
+    "last_synced_at": "2026-12-29T03:26:50.127Z",
     "subscribers": 109000
   },
   {
@@ -1106,8 +1106,8 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.076Z",
-    "subscribers": 91500
+    "last_synced_at": "2026-12-29T03:26:50.146Z",
+    "subscribers": 91800
   },
   {
     "channel_id": "UCdEeiO2lSCCAgiDOwdaLgrQ",
@@ -1115,7 +1115,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.890Z",
+    "last_synced_at": "2026-12-29T03:26:50.093Z",
     "subscribers": 62900
   },
   {
@@ -1143,7 +1143,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.055Z",
+    "last_synced_at": "2026-12-29T03:26:50.117Z",
     "subscribers": 39100
   },
   {
@@ -1152,8 +1152,8 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.031Z",
-    "subscribers": 29700
+    "last_synced_at": "2026-12-29T03:26:50.117Z",
+    "subscribers": 29800
   },
   {
     "channel_id": "UCMgAU9MsdKZWRnRez6Xbyrg",
@@ -1170,7 +1170,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.947Z",
+    "last_synced_at": "2026-12-29T03:26:50.151Z",
     "subscribers": 15800
   },
   {
@@ -1188,7 +1188,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.900Z",
+    "last_synced_at": "2026-12-29T03:26:50.109Z",
     "subscribers": 208000
   },
   {
@@ -1197,8 +1197,8 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.042Z",
-    "subscribers": 78800
+    "last_synced_at": "2026-12-29T03:26:50.128Z",
+    "subscribers": 78900
   },
   {
     "channel_id": "UCdzRetklJZcznLAjW0pHgpQ",
@@ -1225,7 +1225,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.011Z",
+    "last_synced_at": "2026-12-29T03:26:50.111Z",
     "subscribers": 104000
   },
   {
@@ -1235,7 +1235,7 @@
     "priority": 2,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:48.908Z",
-    "subscribers": 238000,
+    "subscribers": 239000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
   },
@@ -1245,7 +1245,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.076Z",
+    "last_synced_at": "2026-12-29T03:26:50.140Z",
     "subscribers": 136000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1256,8 +1256,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.901Z",
-    "subscribers": 82500,
+    "last_synced_at": "2026-12-29T03:26:50.109Z",
+    "subscribers": 82400,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
   },
@@ -1278,8 +1278,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.908Z",
-    "subscribers": 46500,
+    "last_synced_at": "2026-12-29T03:26:50.101Z",
+    "subscribers": 46600,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
   },
@@ -1311,8 +1311,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.917Z",
-    "subscribers": 357000,
+    "last_synced_at": "2026-12-29T03:26:50.141Z",
+    "subscribers": 358000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
   },
@@ -1333,7 +1333,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.921Z",
+    "last_synced_at": "2026-12-29T03:26:50.135Z",
     "subscribers": 101000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1355,7 +1355,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.025Z",
+    "last_synced_at": "2026-12-29T03:26:50.118Z",
     "subscribers": 54700,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1366,7 +1366,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.055Z",
+    "last_synced_at": "2026-12-29T03:26:50.110Z",
     "subscribers": 376000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1388,7 +1388,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.901Z",
+    "last_synced_at": "2026-12-29T03:26:50.118Z",
     "subscribers": 219000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1399,7 +1399,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.996Z",
+    "last_synced_at": "2026-12-29T03:26:50.146Z",
     "subscribers": 183000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1410,7 +1410,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.068Z",
+    "last_synced_at": "2026-12-29T03:26:50.155Z",
     "subscribers": 148000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1432,7 +1432,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.154Z",
+    "last_synced_at": "2026-12-29T03:26:50.152Z",
     "subscribers": 65900,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1443,7 +1443,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.074Z",
+    "last_synced_at": "2026-12-29T03:26:50.152Z",
     "subscribers": 46700,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1454,7 +1454,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.085Z",
+    "last_synced_at": "2026-12-29T03:26:50.147Z",
     "subscribers": 1090000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1465,7 +1465,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.055Z",
+    "last_synced_at": "2026-12-29T03:26:50.110Z",
     "subscribers": 234000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1476,7 +1476,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.044Z",
+    "last_synced_at": "2026-12-29T03:26:50.111Z",
     "subscribers": 158000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1487,7 +1487,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.001Z",
+    "last_synced_at": "2026-12-29T03:26:50.147Z",
     "subscribers": 137000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1509,8 +1509,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "snack",
-    "last_synced_at": "2026-12-28T00:31:48.907Z",
-    "subscribers": 70900,
+    "last_synced_at": "2026-12-29T03:26:50.111Z",
+    "subscribers": 71200,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
   },
@@ -1531,7 +1531,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.908Z",
+    "last_synced_at": "2026-12-29T03:26:50.666Z",
     "subscribers": 31500,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1553,7 +1553,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.936Z",
+    "last_synced_at": "2026-12-29T03:26:50.163Z",
     "subscribers": 179000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1565,7 +1565,7 @@
     "priority": 2,
     "category_hint": "side_dish",
     "last_synced_at": "2026-12-28T00:31:49.090Z",
-    "subscribers": 42200,
+    "subscribers": 42100,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
   },
@@ -1575,7 +1575,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.935Z",
+    "last_synced_at": "2026-12-29T03:26:50.129Z",
     "subscribers": 1110000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1685,7 +1685,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.909Z",
+    "last_synced_at": "2026-12-29T03:26:50.120Z",
     "subscribers": 32500,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1696,7 +1696,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.118Z",
+    "last_synced_at": "2026-12-29T03:26:50.151Z",
     "subscribers": 256000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차"
@@ -1707,7 +1707,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.103Z",
+    "last_synced_at": "2026-12-29T03:26:50.142Z",
     "subscribers": 266000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1729,7 +1729,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.930Z",
+    "last_synced_at": "2026-12-29T03:26:50.155Z",
     "subscribers": 280000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1740,7 +1740,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.085Z",
+    "last_synced_at": "2026-12-29T03:26:50.164Z",
     "subscribers": 308000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1751,7 +1751,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.987Z",
+    "last_synced_at": "2026-12-29T03:26:50.119Z",
     "subscribers": 104000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1763,7 +1763,7 @@
     "priority": 2,
     "category_hint": "healthy",
     "last_synced_at": "2026-12-28T00:31:48.951Z",
-    "subscribers": 128000,
+    "subscribers": 129000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
   },
@@ -1795,7 +1795,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.077Z",
+    "last_synced_at": "2026-12-29T03:26:50.152Z",
     "subscribers": 66100,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1806,7 +1806,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.072Z",
+    "last_synced_at": "2026-12-29T03:26:50.114Z",
     "subscribers": 57500,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1817,7 +1817,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.928Z",
+    "last_synced_at": "2026-12-29T03:26:50.153Z",
     "subscribers": 54800,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1828,7 +1828,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.060Z",
+    "last_synced_at": "2026-12-29T03:26:50.119Z",
     "subscribers": 52400,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1840,7 +1840,7 @@
     "priority": 2,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:49.070Z",
-    "subscribers": 58900,
+    "subscribers": 59000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
   },
@@ -1850,8 +1850,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.103Z",
-    "subscribers": 51800,
+    "last_synced_at": "2026-12-29T03:26:50.156Z",
+    "subscribers": 51900,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
   },
@@ -1872,8 +1872,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.080Z",
-    "subscribers": 39900,
+    "last_synced_at": "2026-12-29T03:26:50.160Z",
+    "subscribers": 40000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
   },
@@ -1883,7 +1883,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.128Z",
+    "last_synced_at": "2026-12-29T03:26:50.156Z",
     "subscribers": 29000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1894,8 +1894,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.138Z",
-    "subscribers": 34100,
+    "last_synced_at": "2026-12-29T03:26:50.167Z",
+    "subscribers": 34300,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
   },
@@ -1916,7 +1916,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.079Z",
+    "last_synced_at": "2026-12-29T03:26:50.173Z",
     "subscribers": 27800,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1938,7 +1938,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.104Z",
+    "last_synced_at": "2026-12-29T03:26:50.165Z",
     "subscribers": 27600,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1949,7 +1949,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.134Z",
+    "last_synced_at": "2026-12-29T03:26:50.136Z",
     "subscribers": 24400,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -1960,8 +1960,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.180Z",
-    "subscribers": 29900,
+    "last_synced_at": "2026-12-29T03:26:50.171Z",
+    "subscribers": 30000,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
   },
@@ -1982,7 +1982,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.090Z",
+    "last_synced_at": "2026-12-29T03:26:50.180Z",
     "subscribers": 26700,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -2004,7 +2004,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:48.936Z",
+    "last_synced_at": "2026-12-29T03:26:50.157Z",
     "subscribers": 18900,
     "added_at": "2026-09-14",
     "added_by": "discover-4차-2"
@@ -2026,7 +2026,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.161Z",
+    "last_synced_at": "2026-12-29T03:26:50.154Z",
     "subscribers": 1350000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2037,7 +2037,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.074Z",
+    "last_synced_at": "2026-12-29T03:26:50.167Z",
     "subscribers": 963000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2070,7 +2070,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.049Z",
+    "last_synced_at": "2026-12-29T03:26:50.176Z",
     "subscribers": 469000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2081,7 +2081,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.914Z",
+    "last_synced_at": "2026-12-29T03:26:50.153Z",
     "subscribers": 274000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2103,7 +2103,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.914Z",
+    "last_synced_at": "2026-12-29T03:26:50.160Z",
     "subscribers": 186000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2125,7 +2125,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.102Z",
+    "last_synced_at": "2026-12-29T03:26:50.157Z",
     "subscribers": 143000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2158,7 +2158,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.062Z",
+    "last_synced_at": "2026-12-29T03:26:50.129Z",
     "subscribers": 78900,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2169,7 +2169,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.092Z",
+    "last_synced_at": "2026-12-29T03:26:50.848Z",
     "subscribers": 74200,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2180,7 +2180,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.934Z",
+    "last_synced_at": "2026-12-29T03:26:50.168Z",
     "subscribers": 65400,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2191,7 +2191,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.092Z",
+    "last_synced_at": "2026-12-29T03:26:50.183Z",
     "subscribers": 64700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2214,7 +2214,7 @@
     "priority": 2,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:49.162Z",
-    "subscribers": 76800,
+    "subscribers": 76900,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
   },
@@ -2225,7 +2225,7 @@
     "priority": 2,
     "category_hint": "healthy",
     "last_synced_at": "2026-12-28T00:31:49.152Z",
-    "subscribers": 39000,
+    "subscribers": 39100,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
   },
@@ -2235,7 +2235,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.159Z",
+    "last_synced_at": "2026-12-29T03:26:50.195Z",
     "subscribers": 36600,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2246,7 +2246,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.213Z",
+    "last_synced_at": "2026-12-29T03:26:50.161Z",
     "subscribers": 31400,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2257,7 +2257,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.151Z",
+    "last_synced_at": "2026-12-29T03:26:50.154Z",
     "subscribers": 29700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2279,7 +2279,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.162Z",
+    "last_synced_at": "2026-12-29T03:26:50.181Z",
     "subscribers": 24500,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2301,7 +2301,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.086Z",
+    "last_synced_at": "2026-12-29T03:26:50.175Z",
     "subscribers": 23700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2312,8 +2312,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.163Z",
-    "subscribers": 24700,
+    "last_synced_at": "2026-12-29T03:26:50.181Z",
+    "subscribers": 24800,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
   },
@@ -2323,7 +2323,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.929Z",
+    "last_synced_at": "2026-12-29T03:26:50.167Z",
     "subscribers": 19600,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2345,8 +2345,8 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.191Z",
-    "subscribers": 22800,
+    "last_synced_at": "2026-12-29T03:26:50.183Z",
+    "subscribers": 22900,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
   },
@@ -2367,7 +2367,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.919Z",
+    "last_synced_at": "2026-12-29T03:26:50.168Z",
     "subscribers": 15000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2378,7 +2378,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:49.146Z",
+    "last_synced_at": "2026-12-29T03:26:50.168Z",
     "subscribers": 14700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2389,7 +2389,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.944Z",
+    "last_synced_at": "2026-12-29T03:26:50.184Z",
     "subscribers": 14500,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2445,7 +2445,7 @@
     "priority": 2,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:49.131Z",
-    "subscribers": 58500,
+    "subscribers": 58700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
   },
@@ -2455,7 +2455,7 @@
     "enabled": true,
     "priority": 2,
     "category_hint": "side_dish",
-    "last_synced_at": "2026-12-28T00:31:49.088Z",
+    "last_synced_at": "2026-12-29T03:26:50.182Z",
     "subscribers": 10700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
@@ -2489,7 +2489,7 @@
     "priority": 2,
     "category_hint": "meal",
     "last_synced_at": "2026-12-28T00:31:49.141Z",
-    "subscribers": 15700,
+    "subscribers": 15800,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-1순위"
   },
@@ -2565,7 +2565,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.961Z",
+    "last_synced_at": "2026-12-29T03:26:50.175Z",
     "subscribers": 212000,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-2순위"
@@ -2598,7 +2598,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.217Z",
+    "last_synced_at": "2026-12-29T03:26:50.176Z",
     "subscribers": 19800,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-2순위"
@@ -2620,7 +2620,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:48.949Z",
+    "last_synced_at": "2026-12-29T03:26:50.204Z",
     "subscribers": 11700,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-2순위"
@@ -2631,8 +2631,8 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "healthy",
-    "last_synced_at": "2026-12-28T00:31:49.285Z",
-    "subscribers": 12300,
+    "last_synced_at": "2026-12-29T03:26:50.373Z",
+    "subscribers": 12400,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-2순위"
   },
@@ -2642,7 +2642,7 @@
     "enabled": true,
     "priority": 3,
     "category_hint": "meal",
-    "last_synced_at": "2026-12-28T00:31:48.952Z",
+    "last_synced_at": "2026-12-29T03:26:50.201Z",
     "subscribers": 16100,
     "added_at": "2026-09-14",
     "added_by": "discover-5차-2순위"
